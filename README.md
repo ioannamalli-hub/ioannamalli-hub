@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=800&color=2C9AB7&center=true&vCenter=true&width=620&lines=I+turn+messy+data+into+clear+business+answers;Funnels%2C+retention+and+pricing+with+SQL;Fraud+detection+with+XGBoost+on+6.3M+rows;Tableau+dashboards+on+public+health+and+air+quality" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=800&color=2C9AB7&center=true&vCenter=true&width=620&lines=I+turn+messy+data+into+clear+business+answers;Who+to+keep%3A+churn+and+retention+on+H%26M+data;Funnels%2C+retention+and+pricing+with+SQL;Fraud+detection+with+XGBoost+on+6.3M+rows;Tableau+dashboards+on+public+health+and+air+quality" alt="Typing intro" />
 </p>
 
 <p align="center">
@@ -43,6 +43,19 @@
 ![SQL](https://img.shields.io/badge/SQL-CTEs%20%C2%B7%20window%20functions-336791?style=flat-square&logo=databricks&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-imbalanced%20data-189FDD?style=flat-square) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square) ![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=flat-square) ![Stats](https://img.shields.io/badge/Stats-χ²%20·%20logistic%20regression%20·%20A%2FB%20tests-6A5ACD?style=flat-square)
 
 ## 🚀 Featured projects
+
+### 🛍️ [Who should get H&M's retention budget?](https://github.com/ioannamalli-hub/hm-customer-segments)
+**SQL (DuckDB) · Python · pandas · scikit-learn · Tableau**: RFM segmentation, cohort retention and a churn model on **2 years of real H&M purchases** (1.98M purchases from an 85K-customer sample), ending in a decision: who gets a retention offer, who gets early access, and who gets let go.
+
+- **15%** of customers (Champions) bring in **44%** of revenue, and most valuable customers are **not** at risk.
+- Only **2%** are high value *and* high risk (3.2% of revenue), so the retention offer budget should be **small and targeted**.
+- Churn drops from **81%** (1 shopping trip) to **6%** (10+ trips) but barely moves with age (48–54%), so the real lever is the **2nd purchase**. Logistic regression chosen over boosting (AUC 0.83) because it explains *why*.
+
+<a href="https://public.tableau.com/app/profile/ioanna.malli4218/viz/hm_budget/3_Whogetstheretentionbudget">
+  <img src="https://raw.githubusercontent.com/ioannamalli-hub/hm-customer-segments/main/charts/dashboard3.png" width="85%" alt="H&M retention budget Tableau dashboard" />
+</a>
+
+▶ Live Tableau dashboards: [1. Who brings in the money?](https://public.tableau.com/app/profile/ioanna.malli4218/viz/hm_budget/1_Whobringsinthemoney) · [2. Do customers come back?](https://public.tableau.com/app/profile/ioanna.malli4218/viz/hm_budget/2_Docustomerscomeback) · [3. Who gets the retention budget?](https://public.tableau.com/app/profile/ioanna.malli4218/viz/hm_budget/3_Whogetstheretentionbudget)
 
 <table>
   <tr>
