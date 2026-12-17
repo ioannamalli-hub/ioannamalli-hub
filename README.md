@@ -18,7 +18,7 @@
 ## 👩‍💻 About me
 
 - 🎓 **MSc Data Science (Distinction)** and **BSc Mathematics with Economics**, Loughborough University.
-- 🚦 My MSc thesis, a **digital twin of traffic on Milos Island**, is under review at a Springer journal.
+- 🚦 My MSc thesis, a **digital twin of traffic on Milos Island**, has been accepted for publication in Urban Informatics (Springer Nature).
 - 🥡 **Ex-founder of Dish Up** (2025–26), a food-rescue marketplace in Tallinn from the Tehnopol Sprint programme. I built the app, ran the research and sales, and used data to guide our decisions.
 - 🏅 Greek **national-team javelin thrower**. Sport taught me discipline; data taught me that things are rarely what they seem at first.
 - 📊 I like questions with a business decision at the end: **who pays, when, why they leave, and what it costs**. I write findings for non-technical readers first.
