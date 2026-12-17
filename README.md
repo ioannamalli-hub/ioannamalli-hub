@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=800&color=2C9AB7&center=true&vCenter=true&width=620&lines=I+turn+messy+data+into+clear+business+answers;Who+to+keep%3A+churn+and+retention+on+H%26M+data;Funnels%2C+retention+and+pricing+with+SQL;Fraud+detection+with+XGBoost+on+6.3M+rows;Tableau+dashboards+on+public+health+and+air+quality" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=800&color=2C9AB7&center=true&vCenter=true&width=620&lines=I+turn+messy+data+into+clear+business+answers;Credit+risk%3A+validating+a+PD+model+out-of-time;Who+to+keep%3A+churn+and+retention+on+H%26M+data;Funnels%2C+retention+and+pricing+with+SQL;Fraud+detection+with+XGBoost+on+6.3M+rows;Tableau+dashboards+on+public+health+and+air+quality" alt="Typing intro" />
 </p>
 
 <p align="center">
@@ -43,6 +43,17 @@
 ![SQL](https://img.shields.io/badge/SQL-CTEs%20%C2%B7%20window%20functions-336791?style=flat-square&logo=databricks&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-imbalanced%20data-189FDD?style=flat-square) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square) ![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=flat-square) ![Stats](https://img.shields.io/badge/Stats-χ²%20·%20logistic%20regression%20·%20A%2FB%20tests-6A5ACD?style=flat-square)
 
 ## 🚀 Featured projects
+
+### 🏦 [Does the PD model still hold up? Credit risk model validation](https://github.com/ioannamalli-hub/credit-risk-validation)
+**Python · pandas · statsmodels · scikit-learn**: built a probability-of-default model on **589K Lending Club loans** (2012–14), then validated it the way a bank's model validation team would, out-of-time on 2015: Gini, KS, Jeffreys calibration test, PSI, segment checks and a challenger model.
+
+- Ranking held out-of-time (**Gini 0.37**), but the model underestimated 2015 defaults: **11.7%** predicted vs **14.9%** actual, failing calibration in **5 of 7** grades.
+- PSI showed only the **interest rate** shifted: Lending Club cut prices within each grade while defaults rose.
+- The rate alone did almost all the work (Gini 0.357 vs 0.366), so the model mostly repeated the lender's own pricing. Recommended removing it and recalibrating.
+
+<a href="https://github.com/ioannamalli-hub/credit-risk-validation">
+  <img src="https://raw.githubusercontent.com/ioannamalli-hub/credit-risk-validation/main/assets/banner_scissors.png" width="85%" alt="Prices went down, risk went up: credit risk model validation" />
+</a>
 
 ### 🛍️ [Who should get H&M's retention budget?](https://github.com/ioannamalli-hub/hm-customer-segments)
 **SQL (DuckDB) · Python · pandas · scikit-learn · Tableau**: RFM segmentation, cohort retention and a churn model on **2 years of real H&M purchases** (1.98M purchases from an 85K-customer sample), ending in a decision: who gets a retention offer, who gets early access, and who gets let go.
@@ -121,21 +132,6 @@
     </td>
   </tr>
 </table>
-
-## 📈 GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ioannamalli-hub&layout=compact&hide_border=true&theme=transparent&title_color=2C9AB7&text_color=8b949e" height="165" alt="Top languages" />
-  <img src="https://streak-stats.demolab.com?user=ioannamalli-hub&hide_border=true&theme=transparent&ring=2C9AB7&fire=2C9AB7&currStreakLabel=2C9AB7" height="165" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ioannamalli-hub/ioannamalli-hub/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ioannamalli-hub/ioannamalli-hub/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/ioannamalli-hub/ioannamalli-hub/output/github-snake.svg" />
-  </picture>
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c9ab7,100:0b3d91&height=110&section=footer" alt="Footer" />
